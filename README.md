@@ -157,31 +157,27 @@ Free Render services sleep when idle, so the first request can be slow.
 - If the same record is edited in two tabs, the last save wins.
 - No component-level unit tests.
 
-## AI development experience
-The initial version of this project was generated with Claude (Anthropic).
+## AI Development Experience
 
-### Code0 (CodeZero)
-Activities not yet recorded.
+Claude (Anthropic) was used to generate the initial version
+of the project. Code0 (CodeZero) was also used during development
+to understand the codebase, assist with testing, and review security.
 
+### Code0 (CodeZero) Activities
 
-## AI-Assisted Development – CodeZero Activities
+1. Application Workflow Analysis
+   - Traced the flow from the React form to Express APIs and MongoDB.
+   - Independently verified the files and functions involved.
+   - Outcome: Improved understanding of the application architecture.
 
-### Activity 1: Understanding Application Architecture
-- **Task:** Trace the complete flow of adding a job application.
-- **CodeZero assistance:** Identified React components, API services, Express routes, controllers and MongoDB models.
-- **Outcome:** Understood the frontend-to-backend data flow.
-- **Code changes:** None.
+2. API Test Improvement
+   - Used Code0 to add a test for a missing company name.
+   - Independently ran the API test suite.
+   - Outcome: All 11 API tests passed.
 
-### Activity 2: API Test Development
-- **Task:** Add a test for rejecting an application with a missing company name.
-- **CodeZero assistance:** Suggested a test following the existing API test structure.
-- **Verification:** Ran the complete API test suite; all 11 tests passed.
-- **Outcome:** Confirmed missing company names are rejected with HTTP 400.
-- **Code changes:** Added one API test.
-
-### Activity 3: Security Review
-- **Task:** Review authentication, JWT validation, password hashing and user-specific access.
-- **CodeZero assistance:** Identified security strengths and potential improvements, including rate limiting and token revocation.
-- **Verification:** Review the named source files independently.
-- **Outcome:** Better understanding of authentication security and production hardening.
-- **Code changes:** None.
+3. Authentication and Security Review
+   - Reviewed password hashing, JWT authentication,
+     protected routes, and user-specific data access.
+   - Independently inspected the relevant backend files.
+   - Outcome: Identified existing security protections
+     and areas for improvement.
