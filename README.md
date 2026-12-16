@@ -62,7 +62,7 @@ e2e/           browser test
 
 ## Installation
 ```bash
-git clone <repository-url> careertrack-mern
+git clone https://github.com/sahasraavadutha/CareerTrack.git careertrack-mern
 cd careertrack-mern/server && npm install
 cd ../client && npm install
 ```
@@ -130,7 +130,7 @@ Run the tests from the project root:
 cd server
 npm test
 ```
-```
+
 **Browser tests** (17 checks). All 17 browser checks passed using Google Chrome. Coverage includes authentication, registration, validation, application CRUD, dashboard statistics, search, filtering, sorting, session persistence, mobile layout, and API error recovery.
 
 With MongoDB, API and client running:
