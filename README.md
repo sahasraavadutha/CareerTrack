@@ -122,11 +122,14 @@ Errors: `{ "message": "...", "fields": { "company": "..." } }` with 400, 401, 40
 ![Details](docs/screenshots/details.png)
 <img src="docs/screenshots/mobile.png" alt="Mobile dashboard" width="300">
 
-## Testing
-**API tests** (10 tests: authentication, CRUD, validation, search, statistics, data isolation).
-They clear the `careertrack_test` database, so never point `MONGODB_TEST_URI` at real data.
+**API tests** (11 tests: authentication, CRUD, validation, search, statistics, data isolation). They clear the `careertrack_test` database, so never point `MONGODB_TEST_URI` at real data.
+
+Run the tests from the project root:
+
 ```bash
-cd server && npm test
+cd server
+npm test
+```
 ```
 **Browser test** (17 checks, including refresh, mobile layout and API failure). With MongoDB, API and
 client running:
