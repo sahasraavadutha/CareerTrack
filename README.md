@@ -131,12 +131,17 @@ cd server
 npm test
 ```
 ```
-**Browser test** (17 checks, including refresh, mobile layout and API failure). With MongoDB, API and
-client running:
+**Browser tests** (17 checks). All 17 browser checks passed using Google Chrome. Coverage includes authentication, registration, validation, application CRUD, dashboard statistics, search, filtering, sorting, session persistence, mobile layout, and API error recovery.
+
+With MongoDB, API and client running:
+
 ```bash
-cd e2e && npm install && npx playwright install chromium && npm test
+cd e2e
+npm install
+npm test
 ```
-It creates a demo account on each run, so use a development database.
+
+The tests use the installed Google Chrome browser and create a new demo account on each run. Use a development database.
 
 ## Deployment
 Not deployed yet. To deploy:
